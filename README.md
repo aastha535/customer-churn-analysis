@@ -1,110 +1,130 @@
-###Project Overview
+# 📉 Reducing Customer Churn in a Telecom Business  
+*A Data-Driven Retention Strategy Case Study*
 
-This project presents an end-to-end customer churn analysis using Python for data analysis and predictive modeling and Power BI for interactive visualization.
-The goal is to identify key churn drivers, understand high-risk customer segments, and provide actionable business recommendations.
+---
 
-----Dataset-------
+## 💼 The Problem
 
-Telecom Customer Churn Dataset
+Customer churn is one of the biggest challenges for telecom companies. Losing customers not only impacts revenue but also increases the cost of acquiring new ones.
 
-~7,000 customer records
+In this case study, I analyzed a telecom dataset to answer one key question:
 
-Features include contract type, tenure, monthly charges, services, and churn status
+👉 *Why are customers leaving, and what can the company do to stop it?*
 
-###Data Preparation (Python – Jupyter Notebook)####
+---
 
-Inspected data structure and summary statistics
+## 🎯 Objective
 
-Handled missing values (null values in TotalCharges)
+- Identify high-risk customers likely to churn  
+- Understand the key drivers behind churn  
+- Recommend practical, data-driven strategies to improve retention  
 
-Converted TotalCharges to numeric format
+---
 
-Created tenure groups for customer segmentation
+## 🔍 What I Found (Key Insights)
 
-Encoded categorical variables for modeling
+After analyzing ~7,000 customer records, a few clear patterns stood out:
 
-####Exploratory Data Analysis#####
+- **Month-to-month customers are the most vulnerable**  
+  → ~43% churn rate, significantly higher than long-term contracts  
 
-Calculated and visualized overall churn rate
+- **The first 6 months are critical**  
+  → Most customers leave early, pointing to onboarding issues  
 
-Analyzed churn by contract type and tenure group
+- **Higher monthly charges increase churn risk**  
+  → Customers may not perceive enough value for the price  
 
-Examined relationship between monthly charges and churn
+- **Fiber optic users churn more**  
+  → Possible service quality or expectation gap  
 
-Analyzed average monthly spend by service type
+- **Top churn drivers (from model):**  
+  → Contract type, tenure, and monthly charges  
 
-Used correlation heatmap to identify key churn drivers
+---
 
-###Predictive Modeling###
+## 📊 What This Means for the Business
 
-Built a Logistic Regression churn prediction model
+This isn’t just about numbers—it’s about decisions.
 
-Performed train-test split
+- The company is **losing customers early in their lifecycle**  
+- High-value customers (paying more) are also at risk  
+- Retention efforts are either missing or poorly timed  
 
-Evaluated model performance using accuracy, precision, and recall
+👉 In simple terms:  
+The business is leaking revenue due to preventable churn.
 
-Analyzed feature importance to identify key churn predictors
+---
 
-Key predictors identified:
-Contract type, tenure, and monthly charges
+## 💡 Recommendations (What Should Be Done)
 
-####Power BI Dashboard####
+Based on the analysis, here’s what the company should do next:
 
-An interactive Power BI dashboard was created to communicate insights clearly to stakeholders.
+- **Push long-term contracts strategically**  
+  Offer targeted discounts or incentives to convert month-to-month users  
 
-##Dashboard Highlights:###
+- **Fix the onboarding experience**  
+  Focus on the first 30–60 days with better support, engagement, and communication  
 
-KPI cards: Total Customers, Churned Customers, Churn Rate
+- **Rework pricing perception**  
+  Introduce bundles or added value for high-paying customers  
 
-Churn Rate by Contract Type
+- **Investigate fiber optic dissatisfaction**  
+  Dive deeper into service issues, complaints, or expectations mismatch  
 
-Churn by Tenure Group
+---
 
-Monthly Charges vs Churn
+## 📈 Potential Impact
 
-Contract-type slicer for dynamic analysis
+If even a portion of high-risk customers are retained:
 
-Concise insights and business recommendations
+- Converting just **25% of monthly users** to long-term plans could significantly reduce churn  
+- Improving early retention can increase **customer lifetime value**  
+- Small retention improvements → **major revenue savings**
 
--------Key Insights------
+---
 
-Month-to-month customers have the highest churn rate (~43%), significantly higher than long-term contracts
+## 🛠️ How the Analysis Was Done
 
-Customers in the first 0–6 months show the highest churn risk
+- Cleaned and prepared raw telecom data (handled missing values, feature formatting)  
+- Explored customer behavior through visual analysis  
+- Built a **Logistic Regression model** to predict churn risk  
+- Identified key drivers influencing customer decisions  
 
-Higher monthly charges are associated with increased churn
+---
 
-Fiber optic service users exhibit higher churn
+## 📊 Dashboard
 
-Predictive modeling confirms contract type, tenure, and charges as primary churn drivers
+An interactive Power BI dashboard was built to make insights easy to explore:
 
-_____Business Recommendations___________
+- Churn rate overview  
+- Customer segmentation (contract type, tenure)  
+- Monthly charges vs churn behavior  
+- Dynamic filters for deeper analysis  
 
-Encourage migration to long-term contracts through incentives
+---
 
-Improve early customer onboarding and engagement
+## 🧰 Tools Used
 
-Reassess pricing and value perception for high-charge customers
+- Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)  
+- Power BI (Dashboard & Visualization)  
+- Jupyter Notebook  
 
-Investigate service experience issues for fiber optic users
+---
 
----Tools & Technologies-----
+## 📁 Project Structure
+.data/
+churn_analysis.ipynb
+powerbi_dashboard.pbix
+screenshots/
+README.md
 
-Python: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
 
-Visualization: Power BI
 
-Modeling: Logistic Regression
+---
 
-Environment: Jupyter Notebook
+## 🧠 Final Thought
 
-Project Structure
-├── data/
-├── churn_analysis.ipynb
-├── powerbi_dashboard.pbix
-├── screenshots/
-└── README.md
+This project goes beyond analysis — it focuses on **understanding customer behavior and translating data into business decisions**.
 
-Conclusion
+Because at the end of the day, data is only useful if it helps a company **act smarter and grow faster.**
 
-This project demonstrates a complete analytics workflow — from data cleaning and exploratory analysis to predictive modeling and business storytelling through dashboards — reflecting practical, real-world data analysis skills.
